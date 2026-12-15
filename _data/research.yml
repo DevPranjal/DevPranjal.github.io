@@ -1,3 +1,15 @@
+- title: "Gita: Repository Evolution as Retrieval Memory for Coding Agents"
+  authors:
+    - name: Pranjal Gulati
+      self: true
+  venue: Frontier IR @ AAAI 2027
+  description: A deterministic code-context system that uses repository evolution as retrieval memory for coding agents.
+  links:
+    - label: pdf
+      url: https://openreview.net/pdf?id=SLRAhIhXnt
+    - label: code
+      url: https://github.com/DevPranjal/gita
+
 - title: Clustered Federated Learning Framework for Non-IID Ambient Noise Mapping for Urban Sensing
   authors:
     - name: Ayshika Kapoor
